@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;600;700&display=swap');
+
+:root {
+  font-family: 'Chivo Mono', monospace;
+  line-height: 1.25;
+  color: #34373d;
+  background: #f4f2f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f2f1;
+}
+
+#root {
+  min-height: 100vh;
+}
